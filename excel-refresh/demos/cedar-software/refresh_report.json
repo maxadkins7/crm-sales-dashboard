@@ -1,0 +1,40 @@
+{
+  "as_of_date": "2026-11-30",
+  "business_id": "cedar-demo",
+  "closed_correction_fields": 0,
+  "data_label": "Fictional demonstration data",
+  "engine_version": "2.0.1",
+  "ignored_workbooks": [],
+  "metric": {
+    "currency": "GBP",
+    "decimal_places": 2,
+    "definition": "Annual contract value of won subscriptions. This is not recognized revenue.",
+    "label": "Won annual contract value"
+  },
+  "metrics": {
+    "excluded": 2,
+    "included": 42,
+    "lost": 10,
+    "open": 12,
+    "source_rows": 44,
+    "win_rate": 0.6666666666666666,
+    "won": 20,
+    "won_amount_units": 16627817
+  },
+  "profile_hash": "8dd45be2d7935285214310b3f9129bf6c06cfa3bb59188004a2bcdec1574dc2e",
+  "selected_file": "Opportunities_30-11-2026.xlsx",
+  "snapshot_count": 2,
+  "sources": [
+    {
+      "as_of_date": "2026-10-31",
+      "file": "Opportunities_31-10-2026.xlsx",
+      "sha256": "8dfde049df562256fb071447ce04d0fa2585dc3cc353780ee1d8ae232ebefbab"
+    },
+    {
+      "as_of_date": "2026-11-30",
+      "file": "Opportunities_30-11-2026.xlsx",
+      "sha256": "1d4ef6242840cd7d26b194486bb17c62271cee26020f85d3266f605889e80c9b"
+    }
+  ],
+  "warnings": []
+}

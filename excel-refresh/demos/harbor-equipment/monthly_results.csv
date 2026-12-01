@@ -1,0 +1,5 @@
+month,source_rows,included,won,lost,open,excluded,win_rate,won_amount,currency
+2026-08,3,3,3,0,0,0,1.0,54437.4,EUR
+2026-09,4,4,4,0,0,0,1.0,67894.6,EUR
+2026-10,10,10,4,6,0,0,0.4,77271.8,EUR
+2026-11,11,11,7,4,0,0,0.6363636363636364,152773.58,EUR

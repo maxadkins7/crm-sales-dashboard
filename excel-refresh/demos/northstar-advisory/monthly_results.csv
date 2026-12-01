@@ -1,0 +1,5 @@
+month,source_rows,included,won,lost,open,excluded,win_rate,won_amount,currency
+2026-08,3,3,3,0,0,0,1.0,32022,USD
+2026-09,4,4,4,0,0,0,1.0,39938,USD
+2026-10,9,9,3,6,0,0,0.3333333333333333,27885,USD
+2026-11,10,10,6,4,0,0,0.6,63211.13,USD

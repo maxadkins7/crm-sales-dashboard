@@ -6,6 +6,25 @@ An interactive dashboard for exploring sales outcomes, team performance, product
 
 The project uses [Maven Analytics’ CRM Sales Opportunities dataset](https://mavenanalytics.io/data-playground/crm-sales-opportunities). The records describe a fictitious computer-hardware business. This repository contains sample data; no employer or client business records are included.
 
+## Follow-up: recurring Excel reports
+
+The project now extends beyond the original fixed dataset with **Excel Sales Dashboard Refresh**, an agent skill for turning recurring Excel sales-opportunity reports into an interactive HTML dashboard with consistent KPIs and historical comparisons.
+
+The goal is to reduce repeated report preparation and dashboard formatting so an analyst can spend more time investigating the results. A saved business profile establishes the export's field mappings, stage meanings, amount definition, currency and fiscal calendar. Subsequent runs validate the dated reports and regenerate the dashboard using those definitions. The workflow flags unsupported or inconsistent data; it does not automatically repair arbitrary exports or decide business definitions.
+
+**[Read the Excel refresh walkthrough and validation results](excel-refresh/README.md).** Three fictional business examples demonstrate different report structures, currencies and reporting rules.
+
+| Original dashboard | Excel refresh workflow |
+| --- | --- |
+| A fixed Maven CRM sample with four dashboard views | Configurable, single-worksheet sales-opportunity exports |
+| Rebuild after changing the source CSVs or template | Add a complete dated snapshot and run the refresh |
+| Analysis of one historical CRM snapshot | Latest results plus comparisons between retained snapshots |
+| Dataset-specific joins and metric definitions | A saved profile and a fixed set of clearly defined KPIs |
+
+The Excel workflow currently requires complete cumulative snapshots and one currency per profile. Scheduling, forecasting, semantic-model access and hosting are separate work. Its completed HTML is a snapshot of the last successful run.
+
+The remaining sections document the **original Maven dashboard**, which remains the root GitHub Pages demo.
+
 ## Purpose
 
 The dashboard helps explore questions a sales manager might ask:

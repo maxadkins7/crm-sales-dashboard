@@ -1,0 +1,40 @@
+{
+  "as_of_date": "2026-11-30",
+  "business_id": "harbor-demo",
+  "closed_correction_fields": 0,
+  "data_label": "Fictional demonstration data",
+  "engine_version": "2.0.1",
+  "ignored_workbooks": [],
+  "metric": {
+    "currency": "EUR",
+    "decimal_places": 2,
+    "definition": "Order value for won equipment opportunities, excluding VAT.",
+    "label": "Won order value"
+  },
+  "metrics": {
+    "excluded": 2,
+    "included": 38,
+    "lost": 10,
+    "open": 10,
+    "source_rows": 40,
+    "win_rate": 0.6428571428571429,
+    "won": 18,
+    "won_amount_units": 35237738
+  },
+  "profile_hash": "933a1d539ca9a7c30398c7d273ac5d3022df35145244b9cf2fc97082122a34b5",
+  "selected_file": "Pipeline_20261130.xlsx",
+  "snapshot_count": 2,
+  "sources": [
+    {
+      "as_of_date": "2026-10-31",
+      "file": "Pipeline_20261031.xlsx",
+      "sha256": "51423afeadea8d601040a16bfc52e0564c39424590d46ff2e188ccda693ce416"
+    },
+    {
+      "as_of_date": "2026-11-30",
+      "file": "Pipeline_20261130.xlsx",
+      "sha256": "0169cca0bc3e07e200380176a99e3e500fd1b11290a36cd1348badcae52b95cc"
+    }
+  ],
+  "warnings": []
+}
