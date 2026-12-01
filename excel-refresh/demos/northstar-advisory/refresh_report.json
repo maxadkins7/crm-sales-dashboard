@@ -1,0 +1,40 @@
+{
+  "as_of_date": "2026-11-30",
+  "business_id": "northstar-demo",
+  "closed_correction_fields": 0,
+  "data_label": "Fictional demonstration data",
+  "engine_version": "2.0.1",
+  "ignored_workbooks": [],
+  "metric": {
+    "currency": "USD",
+    "decimal_places": 2,
+    "definition": "Agreed project fees for won opportunities, before tax.",
+    "label": "Won project fees"
+  },
+  "metrics": {
+    "excluded": 2,
+    "included": 34,
+    "lost": 10,
+    "open": 8,
+    "source_rows": 36,
+    "win_rate": 0.6153846153846154,
+    "won": 16,
+    "won_amount_units": 16305613
+  },
+  "profile_hash": "ae2c1045a4f09bf0347bd56c49ea86d28facb9363f1e5093f5e579e1ed5c92d8",
+  "selected_file": "Sales_2026-11-30.xlsx",
+  "snapshot_count": 2,
+  "sources": [
+    {
+      "as_of_date": "2026-10-31",
+      "file": "Sales_2026-10-31.xlsx",
+      "sha256": "0b85445482b7dc9a58eac20e8c3e18a135128ed15fe5fc4fe4e0f58274510cbd"
+    },
+    {
+      "as_of_date": "2026-11-30",
+      "file": "Sales_2026-11-30.xlsx",
+      "sha256": "816c5e6ba1e0c2aec203ac3c3ca560552a551b13fe8374f04060fad7c895ef81"
+    }
+  ],
+  "warnings": []
+}

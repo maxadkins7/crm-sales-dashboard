@@ -1,0 +1,5 @@
+month,source_rows,included,won,lost,open,excluded,win_rate,won_amount,currency
+2026-08,4,4,4,0,0,0,1.0,40776,GBP
+2026-09,4,4,4,0,0,0,1.0,31950.4,GBP
+2026-10,10,10,4,6,0,0,0.4,36363.2,GBP
+2026-11,12,12,8,4,0,0,0.6666666666666666,57188.57,GBP
